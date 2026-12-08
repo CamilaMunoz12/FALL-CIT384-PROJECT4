@@ -1,0 +1,315 @@
+html {
+    background: #bfe8e6;
+    margin: 0;
+}
+
+body {
+    font-family: Candara, Calibri, "Segoe UI", sans-serif;
+    font-size: 100%;
+    width: 88%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 0;
+    background: #dff5f3;
+    color: #344b4b;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 2.5em 2em 1.5em;
+    background: #b9e7e2;
+    border-bottom: 4px solid #449d98;
+}
+
+header h1 {
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+    font-size: 3.5em;
+    color: #246f6b;
+    margin-bottom: .15em;
+}
+
+header h2 {
+    font-family: Candara, Calibri, "Segoe UI", sans-serif;
+    font-size: 1.4em;
+    font-weight: normal;
+    color: #715f96;
+    border-bottom: none;
+    margin-bottom: .5em;
+}
+
+header p {
+    color: #466b69;
+    margin-bottom: 0;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 1.5em;
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 0 .5em;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #246f6b;
+    font-weight: bold;
+    background: #d8f3ef;
+    padding: .55em 1em;
+    border-radius: 10px;
+}
+
+nav a:hover {
+    background: #d8c9f0;
+    color: #5d4c80;
+}
+
+
+/* MAIN AREA */
+
+main {
+    padding: 2.5em;
+}
+
+h2 {
+    font-family: "Palatino Linotype", Palatino, "Book Antiqua", serif;
+    font-size: 2.2em;
+    color: #246f6b;
+    margin-bottom: .6em;
+}
+
+h3 {
+    font-family: Candara, Calibri, "Segoe UI", sans-serif;
+    font-size: 1.5em;
+    color: #705b94;
+    margin-bottom: .5em;
+}
+
+h4 {
+    font-family: Candara, Calibri, "Segoe UI", sans-serif;
+    color: #557c62;
+    margin-bottom: .5em;
+}
+
+p {
+    margin-bottom: 1.2em;
+}
+
+
+/* INTRO SECTION */
+
+.intro {
+    background: #caeeeb;
+    padding: 2em;
+    margin-bottom: 2em;
+    border-radius: 14px;
+}
+
+
+/* FEATURED RECIPE */
+
+.featured {
+    background: #cdeee7;
+    border-left: 7px solid #449d98;
+    padding: 2em;
+    margin-bottom: 2em;
+    border-radius: 12px;
+}
+
+
+/* FIGURE */
+
+figure {
+    margin: 1.5em auto;
+    text-align: center;
+}
+
+/* ONLY THE FEATURED IMAGE ON INDEX.HTML */
+
+.featured figure {
+    width: 55%;
+    padding: 1em;
+    background: #d9f2df;
+    border: 2px solid #a7d8b3;
+    border-radius: 14px;
+}
+
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/* RECIPE CARDS */
+
+.recipe-card {
+    background: #d9f2df;
+    border: 2px solid #a7d8b3;
+    padding: 1.5em;
+    margin-bottom: 2em;
+    border-radius: 15px;
+}
+
+.recipe-card h3 {
+    color: #557c62;
+}
+
+.recipe-card img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 12px;
+    margin-bottom: 1em;
+}
+
+/*SMALLER TIRAMISU IMAGE */
+.recipe-card img.tiramisu-image{
+    width: 400px;
+    max-width: 100%;
+    height: auto;
+}
+
+/* LAVENDER SIDEBAR */
+
+aside {
+    background: #ded2f3;
+    color: #454056;
+    padding: 1.5em;
+    margin: 2em 0;
+    border-left: 6px solid #9b83c5;
+    border-radius: 12px;
+}
+
+aside h3,
+aside h4 {
+    color: #655184;
+    margin-bottom: .6em;
+}
+
+aside ul {
+    margin-bottom: 0;
+}
+
+
+/* QUOTES */
+
+blockquote {
+    background: #e6dcf6;
+    border-left: 6px solid #9b83c5;
+    padding: 1.2em 1.5em;
+    margin: 1.5em 0;
+    border-radius: 10px;
+    font-style: italic;
+    color: #454056;
+}
+
+
+/* LINKS */
+
+a {
+    color: #655184;
+}
+
+a:hover {
+    color: #246f6b;
+}
+
+
+/* AUDIO */
+
+audio {
+    width: 100%;
+    margin: 1em 0;
+}
+
+
+/* SELECT MENU */
+
+select {
+    padding: .7em;
+    background: #d8f3ef;
+    border: 1px solid #75b9b3;
+    border-radius: 8px;
+    font-family: Candara, Calibri, "Segoe UI", sans-serif;
+    font-size: 1em;
+    color: #344b4b;
+}
+
+
+/* TABLES */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1em;
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    margin-bottom: 1em;
+}
+
+td,
+th {
+    padding: 10px;
+    border-bottom: 1px solid #9bc8c4;
+}
+
+th {
+    background: #d8c9f0;
+    color: #554673;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #347f7a;
+    color: white;
+    text-align: center;
+    padding: 1.5em;
+    margin-top: 2em;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+/* HELPER CLASSES */
+
+.center {
+    text-align: center;
+}
+
+.flowRight {
+    float: right;
+    margin: 0 0 15px 20px;
+}
+
+.flowLeft {
+    float: left;
+    margin: 0 20px 15px 0;
+}

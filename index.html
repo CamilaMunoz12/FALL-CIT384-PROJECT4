@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="A personal website about baking and cooking.">
+    <title>From My Kitchen to Yours | Home</title>
+    <link href="css/styles.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+
+<header>
+    <h1>From My Kitchen to Yours</h1>
+    <p>Baking and cooking have always been passions of mine. I started from a young age
+    and have found the kitchen to be my peaceful place, although it can get a little
+    chaotic sometimes!</p>
+
+    <nav>
+        <ul>
+        <li>
+        <a href="index.html" title="Go to the home page">Intro</a>
+        </li>
+        <li>
+        <a href="sweet-creations.html" title="View sweet recipes">Sweet Creations</a>
+        </li>
+        <li>
+        <a href="savory-bites.html" title="View savory recipes">Savory Bites</a>
+        </li>
+        <li>
+        <a href="favorites.html" title="View my favorite recipes">Favorites</a>
+        </li>
+        </ul>
+    </nav>
+    </header>
+
+    <main>
+
+        <section class="intro">
+        <h2>Welcome to my blog, where I share some of my favorite baking and cooking creations!</h2>
+
+        <p>
+        The purpose of this blog is to motivate and encourage people to find the bright side of things, even when we do not enjoy them 
+        at first. Here, I share some of my favorite foods, recipes, and kitchen tips. Whether I am baking 
+        something sweet or preparing a full meal, I love trying new recipes and learning new techniques, 
+        and I enjoy letting the people around me experience what I create.
+        </p>
+        </section>
+
+        <section class="featured">
+            <h2>Most Wanted Cake</h2>
+
+            <!-- NEW HTML ELEMENT: figure. I am using it to group a photograph related to the featured recipe. -->
+            <figure>
+            <img src="images/TresLechesCake.png"
+                alt="Tres Leches topped with berries"
+                width="600">
+            </figure>
+
+            <h3>Tres Leches</h3>
+
+            <p>
+             Tres Leches is one of my favorite desserts to make. It is a soft cake
+            soaked in three different kinds of milk, which gives it a rich and moist
+            texture. I enjoy making it because it is simple, sweet, and perfect for
+            sharing with family and friends.    
+            </p>
+
+            <p>
+                <a href="sweet-creations.html" title="See the Tres Leches recipe">
+                    View the Tres Leches recipe
+                </a>
+            </p>
+        </section>
+
+
+        <section>
+            <h2>Choose a Recipe Category</h2>
+
+            <p>Select a category to see some of the foods featured on this website.</p>
+
+            <label for="recipe">Recipe Category:</label>
+            <select name="recipe" id="recipe">
+                <!-- NEW HTML ELEMENT: optgroup. I am using it to separate baking recipes from cooking recipes. NEW HTML ATTRIBUTE: label
+                Here it labels this group of options as Baking. -->
+                <optgroup label="Baking">
+                    <option value="Tres Leches">Tres Leches Cake</option>
+                    <option value="Tiramisu">Tiramisu Cake</option>
+                    <option value="NY Cheesecake">NY Cheesecake</option>
+                </optgroup>
+
+                <optgroup label="Cooking">
+                    <option value="Garnachas">Garnachas</option>
+                    <option value="Chiles Rellenos">Chiles Rellenos</option>
+                    <option value="Enchiladas">Enchiladas</option>
+                </optgroup>
+            </select>
+        </section>
+
+
+        <section>
+            <h2>Something I've Learned Along the Way</h2>
+
+            <p>
+                Take a moment to listen to a few tips that have helped me overcome kitchen challenges and stay motivated along the way.
+            </p>
+
+            <!-- NEW HTML ELEMENT: audio. I am using it to play a short audio recording with kitchen tips. NEW HTML ATTRIBUTE: controls -->
+            <audio controls>
+                <source src="audio/baking-tip.m4a" type="audio/mp4">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+
+        <section>
+            <h2>Kitchen Inspiration</h2>
+
+            <!-- NEW HTML ATTRIBUTE: cite. I am using it to identify the online source of the quotation -->
+            <blockquote cite="https://www.brainyquote.com/quotes/julia_child_701529">
+         Usually, one's cooking is better than one thinks it is.
+            </blockquote>
+            <p><cite>-Julia Child</cite></p> 
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>From My Kitchen to Yours | CIT 384 Blog</p>
+    </footer>
+
+</body>
+</html>
