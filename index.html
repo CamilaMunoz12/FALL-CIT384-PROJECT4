@@ -1,49 +1,54 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="utf-8">
     <meta name="description" content="A personal website about baking and cooking.">
     <title>From My Kitchen to Yours | Home</title>
     <link href="css/styles.css" rel="stylesheet" type="text/css">
 </head>
+<!-- JavaScript file for loading JSON data -->
+<script src="js/script.js" defer></script>
+</head>
 
 <body>
 
-<header>
-    <h1>From My Kitchen to Yours</h1>
-    <p>Baking and cooking have always been passions of mine. I started from a young age
-    and have found the kitchen to be my peaceful place, although it can get a little
-    chaotic sometimes!</p>
+    <header>
+        <h1>From My Kitchen to Yours</h1>
+        <p>Baking and cooking have always been passions of mine. I started from a young age
+            and have found the kitchen to be my peaceful place, although it can get a little
+            chaotic sometimes!</p>
 
-    <nav>
-        <ul>
-        <li>
-        <a href="index.html" title="Go to the home page">Intro</a>
-        </li>
-        <li>
-        <a href="sweet-creations.html" title="View sweet recipes">Sweet Creations</a>
-        </li>
-        <li>
-        <a href="savory-bites.html" title="View savory recipes">Savory Bites</a>
-        </li>
-        <li>
-        <a href="favorites.html" title="View my favorite recipes">Favorites</a>
-        </li>
-        </ul>
-    </nav>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html" title="Go to the home page">Intro</a>
+                </li>
+                <li>
+                    <a href="sweet-creations.html" title="View sweet recipes">Sweet Creations</a>
+                </li>
+                <li>
+                    <a href="savory-bites.html" title="View savory recipes">Savory Bites</a>
+                </li>
+                <li>
+                    <a href="favorites.html" title="View my favorite recipes">Favorites</a>
+                </li>
+            </ul>
+        </nav>
     </header>
 
     <main>
 
         <section class="intro">
-        <h2>Welcome to my blog, where I share some of my favorite baking and cooking creations!</h2>
+            <h2>Welcome to my blog, where I share some of my favorite baking and cooking creations!</h2>
 
-        <p>
-        The purpose of this blog is to motivate and encourage people to find the bright side of things, even when we do not enjoy them 
-        at first. Here, I share some of my favorite foods, recipes, and kitchen tips. Whether I am baking 
-        something sweet or preparing a full meal, I love trying new recipes and learning new techniques, 
-        and I enjoy letting the people around me experience what I create.
-        </p>
+            <p>
+                The purpose of this blog is to motivate and encourage people to find the bright side of things, even
+                when we do not enjoy them
+                at first. Here, I share some of my favorite foods, recipes, and kitchen tips. Whether I am baking
+                something sweet or preparing a full meal, I love trying new recipes and learning new techniques,
+                and I enjoy letting the people around me experience what I create.
+            </p>
         </section>
 
         <section class="featured">
@@ -51,18 +56,16 @@
 
             <!-- NEW HTML ELEMENT: figure. I am using it to group a photograph related to the featured recipe. -->
             <figure>
-            <img src="images/TresLechesCake.png"
-                alt="Tres Leches topped with berries"
-                width="600">
+                <img src="images/TresLechesCake.png" alt="Tres Leches topped with berries" width="600">
             </figure>
 
             <h3>Tres Leches</h3>
 
             <p>
-             Tres Leches is one of my favorite desserts to make. It is a soft cake
-            soaked in three different kinds of milk, which gives it a rich and moist
-            texture. I enjoy making it because it is simple, sweet, and perfect for
-            sharing with family and friends.    
+                Tres Leches is one of my favorite desserts to make. It is a soft cake
+                soaked in three different kinds of milk, which gives it a rich and moist
+                texture. I enjoy making it because it is simple, sweet, and perfect for
+                sharing with family and friends.
             </p>
 
             <p>
@@ -101,7 +104,8 @@
             <h2>Something I've Learned Along the Way</h2>
 
             <p>
-                Take a moment to listen to a few tips that have helped me overcome kitchen challenges and stay motivated along the way.
+                Take a moment to listen to a few tips that have helped me overcome kitchen challenges and stay motivated
+                along the way.
             </p>
 
             <!-- NEW HTML ELEMENT: audio. I am using it to play a short audio recording with kitchen tips. NEW HTML ATTRIBUTE: controls -->
@@ -109,6 +113,12 @@
                 <source src="audio/baking-tip.m4a" type="audio/mp4">
                 Your browser does not support the audio element.
             </audio>
+
+            <!-- Load an additional baking tip from data.json -->
+            <p>Click the button below to discover another baking tip.</p>
+
+            <button id="load-data">Load data</button>
+            <p id="data-output"></p>
         </section>
 
 
@@ -117,9 +127,9 @@
 
             <!-- NEW HTML ATTRIBUTE: cite. I am using it to identify the online source of the quotation -->
             <blockquote cite="https://www.brainyquote.com/quotes/julia_child_701529">
-         Usually, one's cooking is better than one thinks it is.
+                Usually, one's cooking is better than one thinks it is.
             </blockquote>
-            <p><cite>-Julia Child</cite></p> 
+            <p><cite>-Julia Child</cite></p>
         </section>
 
     </main>
@@ -130,4 +140,5 @@
     </footer>
 
 </body>
+
 </html>
