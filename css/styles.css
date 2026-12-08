@@ -1,3 +1,14 @@
+/* Include padding and borders in each element's width */
+* {
+    box-sizing: border-box;
+}
+
+/* Images never grow wider than their containers */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
 html {
     background: #bfe8e6;
     margin: 0;
@@ -6,8 +17,8 @@ html {
 body {
     font-family: Candara, Calibri, "Segoe UI", sans-serif;
     font-size: 100%;
-    width: 88%;
-    max-width: 1150px;
+    width: 90%;
+    max-width: 960px;
     margin: 0 auto;
     padding: 0;
     background: #dff5f3;
@@ -15,7 +26,13 @@ body {
     line-height: 1.7;
 }
 
-h1, h2, h3, h4, h5, h6, p {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
     margin: 0;
     padding: 0;
 }
@@ -184,7 +201,7 @@ figure img {
 }
 
 /*SMALLER TIRAMISU IMAGE */
-.recipe-card img.tiramisu-image{
+.recipe-card img.tiramisu-image {
     width: 400px;
     max-width: 100%;
     height: auto;
