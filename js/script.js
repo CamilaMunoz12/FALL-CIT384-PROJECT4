@@ -4,10 +4,13 @@ document.querySelector('#load-data').addEventListener('click', async () => {
 
     try {
         const response = await fetch('data.json'); // Ask the server for the file
-        const data = await response.json(); // Turn the JSON text into a JavaScript object
-        output.textContent = data.message; // Show the message on the page
+        const data = await response.json(); // Convert JSON into a JavaScript object
+
+        // Display the message and author on the page
+        output.textContent = data.message + " - By " + data.author;
+
     } catch (error) {
-        // If anything goes wrong, show this message
+        // Display an error message if the request fails
         output.textContent = 'Sorry, the data could not be loaded.';
     }
 });
