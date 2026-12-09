@@ -163,6 +163,7 @@ figure {
     text-align: center;
 }
 
+
 /* ONLY THE FEATURED IMAGE ON INDEX.HTML */
 
 .featured figure {
@@ -203,12 +204,15 @@ figure img {
     margin-bottom: 1em;
 }
 
-/*SMALLER TIRAMISU IMAGE */
+
+/* SMALLER TIRAMISU IMAGE */
+
 .recipe-card img.tiramisu-image {
     width: 400px;
     max-width: 100%;
     height: auto;
 }
+
 
 /* LAVENDER SIDEBAR */
 
@@ -276,6 +280,7 @@ select {
     font-size: 1em;
     color: #344b4b;
 }
+
 
 /* TABLES */
 
